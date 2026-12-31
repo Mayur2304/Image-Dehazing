@@ -1,0 +1,27 @@
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+
+# Generated video frames (recreate with ffa-net/net/frame.ipynb)
+ffa-net/net/frames/
+ffa-net/net/clear_video_frame/
+
+# Scratch notebook (duplicate of frame.ipynb)
+ffa-net/net/Untitled.ipynb
+
+# Duplicate of dcp-dehaze/test-images
+dcp-dehaze/ground-truth/
+
+# Model weights (download link in README)
+*.pk
+*.npy
+
+# Research papers (linked in README)
+6865-Article*.pdf
+Single_Image_Haze_Removal*.pdf
+
+# Project report and presentation (kept locally only)
+Mini Project Report.pdf
+Mini Project PPT.pptx
